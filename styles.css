@@ -225,14 +225,14 @@ html, body {
   justify-content: center;
   align-items: center;
   gap: 25px;
-  padding: 3vh 3vh;
+  padding: 5vh 10vh;
   width: 100%;
   background-color: #FDF098FF;
 }
 
 .butterfly img,
 .butterfly video {
-  width: 27%;
+  width: 75%;
   height: auto;
 }
 
@@ -241,14 +241,14 @@ html, body {
   justify-content: center;
   align-items: center;
   gap: 25px;
-  padding: 3vh 3vh;
+  padding: 5vh 10vh;
   width: 100%;
   background-color: #DBC098FF;
 }
 
 .snail img,
 .snail video {
-  width: 27%;
+  width: 75%;
   height: auto;
 }
 
@@ -449,6 +449,6 @@ html, body {
 
   .divider {
     max-width: 90%;                      
-    margin: 20px auto;
+    margin: 10px auto;
   }
 }
