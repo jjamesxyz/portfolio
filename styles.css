@@ -220,37 +220,29 @@ html, body {
   display: block;
 }
 
-.butterfly {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 25px;
-  padding: 5vh 10vh;
-  width: 100%;
-  background-color: #FDF098FF;
-}
-
-.butterfly img,
-.butterfly video {
-  width: 75%;
-  height: auto;
-}
-
+.butterfly,
 .snail {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 25px;
-  padding: 5vh 10vh;
+  padding: 5vh 20px;
   width: 100%;
+}
+
+.butterfly {
+   background-color: #FDF098FF;
+}
+
+.snail {
   background-color: #DBC098FF;
 }
 
-.snail img,
+.butterfly video,
 .snail video {
-  width: 75%;
+  width: 80%;
   height: auto;
 }
+
 
 
 .snowy {
@@ -409,25 +401,17 @@ html, body {
     width: calc(33.333% - 7px);          
   }
 
-  .butterfly {
-  gap: 10px;                          
-  padding: 10px 10px;
+  .butterfly,
+  .snail {                       
+  padding: 20px 10px;
   }
 
-  .butterfly img,
-  .butterfly video {
-    width: calc(33.333% - 7px);          
-  }
-
-  .snail {
-  gap: 10px;                          
-  padding: 10px 10px;
-  }
-
-  .snail img,
+  .butterfly video,
   .snail video {
-    width: calc(33.333% - 7px);          
+    width:100%    
   }
+
+
 
 
   .realitysurf {
